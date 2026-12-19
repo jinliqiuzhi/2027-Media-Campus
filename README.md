@@ -1,8 +1,8 @@
 # 2027 传媒影视直播校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的传媒影视直播方向的校招岗位（含影视媒体、采编写作与直播岗位），共 52 个，每天自动更新。
+最近 30 天企业官网新发布的传媒影视直播方向的校招岗位（含影视媒体、采编写作与直播岗位），共 53 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_media_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,7 +51,7 @@
 ## 目录
 
 - [采编/写作/出版](#采编写作出版)（35）
-- [影视媒体](#影视媒体)（10）
+- [影视媒体](#影视媒体)（11）
 - [直播](#直播)（5）
 - [其他](#其他)（2）
 
@@ -59,6 +59,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中央广播电视总台 | 编辑记者（地方总站）4人 | 南京、合肥、贵阳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216312.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 | 中国有研 | 出版专员-出版拓展部_有科出版2027校园招聘 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 | 雄安传媒 | 新闻采编和新媒体运营 | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1173629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 | 机械工业北京电工技术经济研究所 | 期刊编辑(电气类科技期刊) | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
@@ -93,12 +94,12 @@
 | 江西辉煌铝业 | 文案编辑 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162625.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 | 中冶建筑研究总院 | 建筑编辑岗-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161045.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 | 中冶建筑研究总院 | 建筑编辑岗-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
-| 清华大学出版社 | 组稿编辑2026 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161140.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
 
 ## 影视媒体
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 上汽集团 | AI视频设计 | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1216230.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
 | 中国旅游集团 | 编导 | 深圳 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212273.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
 | 河北省话剧院演艺 | 导演 | 石家庄 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
 | 乐刻运动 | 短视频拍摄剪辑26/27 | 杭州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
