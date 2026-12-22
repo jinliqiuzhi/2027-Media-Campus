@@ -1,24 +1,26 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
     {
-      "id": 1216985,
-      "title": "编辑记者11人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
+      "id": 1218689,
+      "title": "全媒体专员",
+      "company": "东莞市羊城晚报媒体发展有限公司",
+      "brand": "东莞市羊城晚报媒体发展",
       "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709955323856155",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=644",
       "status": "open",
       "cities": [
-        "北京"
+        "东莞"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "北京",
-          "city": "北京"
+          "province": "广东",
+          "city": "东莞"
         }
       ],
       "recruit_type": "campus",
@@ -28,43 +30,400 @@
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
-      "industries": [],
+      "industries": [
+        "传媒/文娱"
+      ],
       "majors": [
-        "经济学类",
-        "金融学类",
-        "法学类",
-        "政治学类",
-        "社会学类",
-        "汉语言文学",
-        "新闻传播学类",
-        "广播电视编导",
-        "播音与主持艺术"
+        "新闻学",
+        "广告学",
+        "传播学",
+        "市场营销",
+        "设计学类"
       ],
       "graduation_requirement": null,
-      "major_requirement": "本科专业：经济学类（0201）、金融学类（0203）、法学类（0301）、政治学类（0302）、社会学类（0303）、汉语言文学（050101）、新闻传播学类（0503）、广播电视编导（130305）、播音与主持艺术（130309）\n研究生专业：法学（0301）、政治学（0302）、社会学（0303）、中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552）、戏剧与影视（1354）",
+      "major_requirement": "新闻学、传播学、播音主持、市场营销、广告、公关、设计、动漫等相关专业",
       "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
-      "experience_requirement": "应届生",
+      "experience_requirement": "应届 / 无经验",
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
       "salary_min": null,
       "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "skills": [
+        "社交",
+        "沟通",
+        "策划",
+        "组织",
+        "文字功底",
+        "新媒体采编播能力"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:27.919415"
     },
     {
-      "id": 1216984,
-      "title": "编辑记者（民族语言）2人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
+      "id": 1218688,
+      "title": "评论员",
+      "company": "羊城晚报报业集团（羊城晚报社）",
+      "brand": "羊城晚报报业集团",
       "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709956129162523",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=643",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "作者/撰稿人",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "哲学",
+        "社会学",
+        "法律英语",
+        "新闻传播学类",
+        "历史学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制本科及以上学历，经济、法律、历史、哲学、社会学、新闻传播、中文等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字功底",
+        "经济、金融、文化、民生、教育、健康等若干垂直领域的观察",
+        "新闻敏感性",
+        "独立的思考分析能力",
+        "独立撰写评论",
+        "视频制作能力",
+        "自然流畅出镜表达"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:27.413207"
+    },
+    {
+      "id": 1218686,
+      "title": "全媒体采编（报纸编辑方向）",
+      "company": "集团（晚报社）",
+      "brand": "集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=642",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "哲学",
+        "经济学",
+        "新闻传播学类",
+        "新闻学",
+        "传播学",
+        "历史学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "中文、新闻、哲学、经济学、历史学、传播学相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "传统文化根基",
+        "文字功底",
+        "国内国际时事政治敏感",
+        "主流媒体话语体系"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:30.960677"
+    },
+    {
+      "id": 1218683,
+      "title": "全媒体采编",
+      "company": "广东新快报社",
+      "brand": "广东新快报社",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=637",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "记者/采编",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "新闻传播学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制本科及以上学历，新闻传播等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "新闻策划能力",
+        "新闻敏感性"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:14.601826"
+    },
+    {
+      "id": 1218682,
+      "title": "摄影摄像记者",
+      "company": "集团（晚报社）",
+      "brand": "集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=636",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "记者/采编",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "影视摄影与制作",
+        "摄影"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "新闻、摄影、影视制作等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "视频拍摄",
+        "剪辑",
+        "后期包装",
+        "审美能力"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:41.243469"
+    },
+    {
+      "id": 1218681,
+      "title": "新媒体编辑",
+      "company": "羊城晚报报业集团（羊城晚报社）",
+      "brand": "羊城晚报报业集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=635",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "网站编辑",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "传播学",
+        "摄影"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "新闻、传播、摄影、影视、美术动画等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "新媒体编辑技能与素养",
+        "短视频平台运营能力",
+        "短视频内容策划、制作能力"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:34.770871"
+    },
+    {
+      "id": 1218680,
+      "title": "全媒体记者（驻上海）",
+      "company": "羊城晚报报业集团（羊城晚报社）",
+      "brand": "羊城晚报报业集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=634",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "记者/采编",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "哲学",
+        "新闻传播学类",
+        "历史学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制本科及以上学历，新闻传播、中文、经济、外语、历史、哲学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字功底",
+        "新闻敏感性",
+        "融媒体产品创意策划、制作能力"
+      ],
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:34.850624"
+    },
+    {
+      "id": 1218679,
+      "title": "全媒体记者（驻北京）",
+      "company": "羊城晚报报业集团（羊城晚报社）",
+      "brand": "羊城晚报报业集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=633",
       "status": "open",
       "cities": [
         "北京"
@@ -83,21 +442,20 @@
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
-      "industries": [],
-      "majors": [
-        "民族学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "戏剧与影视学类",
-        "广播电视编导",
-        "播音与主持艺术"
+      "industries": [
+        "传媒/文娱"
       ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科专业：民族学（030401）、中国语言文学类（0501）、新闻传播学类（0503）、广播电视编导（130305）、播音与主持艺术（130309）\n研究生专业：中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552）、戏剧与影视（1354）",
+      "majors": [
+        "哲学",
+        "新闻传播学类",
+        "历史学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "新闻传播、中文、经济、外语、历史、哲学等相关专业",
       "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
-      "experience_requirement": "应届生",
+      "experience_requirement": "应届 / 无经验",
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
@@ -105,255 +463,57 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "蒙古语、藏语、维吾尔语、哈萨克语、朝鲜语中的一种",
-        "新闻采写编辑"
+        "文字功底",
+        "新闻敏感性",
+        "融媒体产品创意策划、制作能力"
       ],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:22.507614"
     },
     {
-      "id": 1216983,
-      "title": "编辑记者（新媒体方向）9人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
+      "id": 1218678,
+      "title": "全媒体记者（文化方向）",
+      "company": "羊城晚报报业集团（羊城晚报社）",
+      "brand": "羊城晚报报业集团",
       "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709956699587867",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://job.ycwb.com.cn/ycwb/jobDetail?id=632",
       "status": "open",
       "cities": [
-        "北京"
+        "广州"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "北京",
-          "city": "北京"
+          "province": "广东",
+          "city": "广州"
         }
       ],
       "recruit_type": "campus",
       "category": "直播/影视/传媒",
       "subcategory": "采编/写作/出版",
-      "category_l3": null,
+      "category_l3": "记者/采编",
       "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "汉语言文学",
-        "新闻传播学类",
-        "广播电视编导",
-        "动画",
-        "视觉传达设计",
-        "数字媒体艺术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科专业：汉语言文学（050101）、新闻传播学类（0503）、广播电视编导（130305）、动画（130310）、视觉传达设计（130502）、数字媒体艺术（130508）\n研究生专业：中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552） 、戏剧与影视（1354）、设计（1357）、设计学（1403）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216981,
-      "title": "播音主持（新闻方向）2人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709958679299355",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "主持人/DJ",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "新闻传播学类",
-        "播音与主持艺术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科专业：新闻传播学类（0503）、播音与主持艺术（130309）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216980,
-      "title": "播音主持（体育节目方向）1人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709959350387995",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "主持人/DJ",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "体育教育",
-        "新闻传播学类",
-        "播音与主持艺术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科专业：体育教育（040201）、新闻传播学类（0503）、播音与主持艺术（130309）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "体育赛事播出基本规律"
-      ],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216961,
-      "title": "编导1人",
-      "company": "中央新闻纪录电影制片厂（集团）",
-      "brand": "中央新闻纪录电影制片厂",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709971832636699",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "导演/编导",
-      "education_min": "master",
       "years_min": null,
       "years_max": null,
       "industries": [
         "传媒/文娱"
       ],
       "majors": [
-        "艺术学",
+        "文学",
+        "传播学",
+        "历史学类",
         "艺术学理论类"
       ],
       "graduation_requirement": null,
-      "major_requirement": "艺术学（1301）等相关专业",
+      "major_requirement": "全日制本科及以上学历，文学、艺术、历史、传播等相关专业。",
       "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216960,
-      "title": "编导（纪录片方向）1人",
-      "company": "中央新闻纪录电影制片厂（集团）",
-      "brand": "中央新闻纪录电影制片厂",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709972470170907",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "导演/编导",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "中国语言文学类",
-        "新闻传播学类",
-        "艺术学",
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552）、艺术学（1301）、戏剧与影视（1354）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "有长短纪录片制作经验，并能熟练使用英语进行采写工作",
+      "experience_requirement": "应届 / 无经验",
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
@@ -361,152 +521,74 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "长短纪录片制作经验",
-        "英语进行采写工作"
+        "文字能力",
+        "热点捕捉",
+        "主导策划能力",
+        "视频剪辑",
+        "基础设计技能",
+        "全平台新闻产品运营手法"
       ],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "posted_at": "2026-12-21T00:00:00",
+      "first_seen_at": "2026-12-21T20:46:43.238263",
+      "last_seen_at": "2026-12-21T20:48:32.969065"
     },
     {
-      "id": 1216959,
-      "title": "编导（文艺创作方向）1人",
-      "company": "中央新闻纪录电影制片厂（集团）",
-      "brand": "中央新闻纪录电影制片厂",
+      "id": 1216312,
+      "title": "编辑记者（地方总站）4人",
+      "company": "中央广播电视总台",
+      "brand": "中央广播电视总台",
       "company_logo_url": null,
       "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709973376140571",
+      "url": "https://www.iguopin.com/job/detail?id=231709957353899291",
       "status": "open",
       "cities": [
-        "北京"
+        "南京",
+        "合肥",
+        "贵阳",
+        "兰州"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "导演/编导",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "戏剧与影视（1354）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "影视全流程制作",
-        "纪录片、专题片等策划编导与后期制作"
-      ],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216958,
-      "title": "影视剪辑1人",
-      "company": "中央新闻纪录电影制片厂（集团）",
-      "brand": "中央新闻纪录电影制片厂",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709973963343131",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
+          "province": "江苏",
+          "city": "南京"
+        },
         {
           "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "视频剪辑",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "戏剧与影视（1354）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216951,
-      "title": "内容制作2人",
-      "company": "央视频融媒体发展有限公司",
-      "brand": "央视频融媒体发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VDwSa1y0e0U4o4wHZ3Ew1bE.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709978644186395",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
+          "province": "安徽",
+          "city": "合肥"
+        },
         {
           "country": "CN",
-          "province": "北京",
-          "city": "北京"
+          "province": "贵州",
+          "city": "贵阳"
+        },
+        {
+          "country": "CN",
+          "province": "甘肃",
+          "city": "兰州"
         }
       ],
       "recruit_type": "campus",
       "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
+      "subcategory": "采编/写作/出版",
       "category_l3": null,
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
+      "industries": [],
       "majors": [
+        "中国语言文学类",
+        "汉语言文学",
         "新闻传播学类",
-        "广播电视学",
+        "艺术学",
         "戏剧与影视学类",
         "广播电视编导",
-        "戏剧影视美术设计"
+        "播音与主持艺术",
+        "影视摄影与制作"
       ],
       "graduation_requirement": "应届生",
-      "major_requirement": "广播电视学（050302）、广播电视编导（130305）、戏剧影视美术设计（130307）\n新闻传播学（0503）、戏剧与影视（1354）等相关专业",
+      "major_requirement": "本科专业：汉语言文学（050101）、新闻传播学类（0503）、广播电视编导（130305）、播音与主持艺术（130309）、影视摄影与制作（130311T）\n研究生专业：中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552）、艺术学（1301）、戏剧与影视（1354）",
       "major_status": "required",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -519,280 +601,8 @@
       "salary_max": null,
       "skills": [],
       "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216947,
-      "title": "编辑记者2人",
-      "company": "央视国际网络有限公司",
-      "brand": "央视国际网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3fXHc61ThRpg24KuU43A1W46.ico",
-      "company_tags": [
-        "internet"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231709981211100443",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "马克思主义理论",
-        "中国语言文学类",
-        "新闻传播学类",
-        "艺术学",
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "政治学类（0302）、汉语言文学（050101）、新闻传播学类（0503）\n马克思主义理论（0305）、中国语言文学（0501）、新闻传播学（0503）、新闻与传播（0552）、艺术学（1301）、戏剧与影视（1354）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216945,
-      "title": "编辑（英语）1人",
-      "company": "国广国际在线网络（北京）有限公司",
-      "brand": "国广国际在线网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ACFZP4AJmtXjdh9D49vLd0.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709982452614427",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "政治学类",
-        "中国语言文学类",
-        "汉语国际教育",
-        "外国语言文学类",
-        "英语",
-        "翻译",
-        "新闻传播学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "政治学类（0302）、汉语国际教育（050103）、新闻传播学类（0503）、英语（055101）\n中国语言文学（0501）、外国语言文学（0502）、新闻传播学（0503）、翻译（0551）、新闻与传播（0552）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216939,
-      "title": "编辑（医学方向）1人",
-      "company": "央广云听文化传媒有限公司",
-      "brand": "央广云听文化传媒",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3c5lQ9GyHfv4kxC6K2tVUhK.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709986395260187",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻传播学类",
-        "基础医学类",
-        "基础医学",
-        "公共卫生与预防医学类",
-        "中医学",
-        "药学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "新闻传播学类（0503）\n基础医学（1001）、公共卫生与预防医学（1004）、中医学（1005）、药学（1007）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216938,
-      "title": "视频制作5人",
-      "company": "央广云听文化传媒有限公司",
-      "brand": "央广云听文化传媒",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3c5lQ9GyHfv4kxC6K2tVUhK.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709987183789339",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "广播电视编导",
-        "戏剧影视导演",
-        "动画",
-        "影视摄影与制作",
-        "影视技术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "广播电视编导（130305）、戏剧影视导演（130306）、动画（130310）、影视摄影与制作（130311T）、影视技术（130312T）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
-    },
-    {
-      "id": 1216937,
-      "title": "内容制作1人",
-      "company": "央广云听文化传媒有限公司",
-      "brand": "央广云听文化传媒",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3c5lQ9GyHfv4kxC6K2tVUhK.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709987770991899",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "社会学",
-        "教育学",
-        "家庭教育",
-        "心理学类",
-        "心理学",
-        "应用心理学",
-        "心理、脑与认知科学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "社会学（030301）、教育学（040101）、家庭教育（040115T）、心理学（071101）、应用心理学（071102）、心理、脑与认知科学（071103TK）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "first_seen_at": "2026-12-18T20:56:22.557193",
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1216230,
@@ -845,7 +655,7 @@
       ],
       "posted_at": "2026-12-17T07:28:42",
       "first_seen_at": "2026-12-18T20:53:04.840955",
-      "last_seen_at": "2026-12-20T20:31:14.609016"
+      "last_seen_at": "2026-12-21T21:06:22.679955"
     },
     {
       "id": 1214626,
@@ -897,7 +707,75 @@
       ],
       "posted_at": "2026-12-16T17:49:03.305000",
       "first_seen_at": "2026-12-17T20:48:45.836032",
-      "last_seen_at": "2026-12-20T21:05:17.394336"
+      "last_seen_at": "2026-12-21T20:20:56.176643"
+    },
+    {
+      "id": 1218987,
+      "title": "项目BP",
+      "company": "中旅数智科技（深圳）有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/epIRjJAUAyypJqt3ahHLi.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232383598580209670",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "历史学",
+        "文物与博物馆学",
+        "信息管理与信息系统",
+        "文化产业管理",
+        "旅游管理",
+        "艺术史论"
+      ],
+      "graduation_requirement": "面向应届毕业生",
+      "major_requirement": "专业不限，中文、历史学、文物与博物馆学、艺术史、新闻传播学、文化产业管理、旅游管理、项目管理、信息管理与信息系统等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中文写作及文字编辑能力",
+        "语言敏感度",
+        "叙事能力",
+        "逻辑思维能力",
+        "学术写作能力",
+        "信息检索",
+        "资料整理与分析能力",
+        "文档编制与汇报呈现能力",
+        "常用办公软件",
+        "主流AI工具"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:07:36.050690"
     },
     {
       "id": 1212273,
@@ -950,7 +828,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1214069,
@@ -995,7 +873,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201856,
@@ -1052,7 +930,7 @@
       ],
       "posted_at": "2026-12-10T11:59:11",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-20T19:10:25.418166"
+      "last_seen_at": "2026-12-21T19:28:36.347335"
     },
     {
       "id": 1184247,
@@ -1101,7 +979,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:13:40",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184250,
@@ -1150,7 +1028,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:11:54",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184252,
@@ -1201,7 +1079,7 @@
       ],
       "posted_at": "2026-12-03T08:09:21",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1186646,
@@ -1262,7 +1140,7 @@
       ],
       "posted_at": "2026-12-03T01:49:00",
       "first_seen_at": "2026-12-03T16:57:02.031282",
-      "last_seen_at": "2026-12-20T19:02:06.688301"
+      "last_seen_at": "2026-12-21T19:02:28.207915"
     },
     {
       "id": 1188286,
@@ -1319,7 +1197,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1178603,
@@ -1380,7 +1258,7 @@
       ],
       "posted_at": "2026-11-27T02:58:23.141000",
       "first_seen_at": "2026-11-27T21:14:51.453730",
-      "last_seen_at": "2026-12-20T19:16:15.387397"
+      "last_seen_at": "2026-12-21T19:18:28.413557"
     },
     {
       "id": 1201103,
@@ -1442,7 +1320,7 @@
       ],
       "posted_at": "2026-11-27T01:27:03",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-20T21:02:43.172928"
+      "last_seen_at": "2026-12-21T20:46:59.303624"
     },
     {
       "id": 1173629,
@@ -1502,7 +1380,7 @@
       ],
       "posted_at": "2026-11-26T17:28:03",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1173892,
@@ -1561,7 +1439,66 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
+    },
+    {
+      "id": 1173884,
+      "title": "演艺策划岗",
+      "company": "中旅国际-深圳锦绣中华发展有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228785680887582433",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "影视策划",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [
+        "表演",
+        "戏剧影视文学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，戏剧影视文学、编导、表演、文创策划等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "创意构思",
+        "脚本撰写",
+        "项目统筹能力",
+        "独立撰写策划方案",
+        "跨部门沟通"
+      ],
+      "posted_at": "2026-11-26T16:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-21T21:52:36.515792"
     },
     {
       "id": 1173554,
@@ -1617,7 +1554,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1171731,
@@ -2942,7 +2879,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1169890,
@@ -3000,7 +2937,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1176420,
@@ -3561,7 +3498,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162625,
@@ -3608,7 +3545,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
