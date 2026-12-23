@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的传媒影视直播方向的校招岗位（含影视媒体、采编写作与直播岗位），兼顾 2026 届春招补录与 2027 届校招，共 **62** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [采编/写作/出版](#采编写作出版)（43）
-- [影视媒体](#影视媒体)（12）
+- [采编/写作/出版](#采编写作出版)（42）
+- [影视媒体](#影视媒体)（13）
 - [直播](#直播)（5）
 - [其他](#其他)（2）
 
@@ -81,12 +81,13 @@
 | **新华网福建分公司** | **[采编人员](https://jinliqiuzhi.com/jobs/1168221.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-24 | — |
 | **新华网上海分公司** | **[采编人员](https://jinliqiuzhi.com/jobs/1168217.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 上海 | 2026-11-24 | — |
 | **新华网山西分公司** | **[编辑](https://jinliqiuzhi.com/jobs/1168210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-24 | — |
-| **江西辉煌铝业** | **[文案编辑](https://jinliqiuzhi.com/jobs/1162625.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 南昌 | 2026-11-23 | — |
 
 ## 影视媒体
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **辽宁乐股软件** | **[编导](https://jinliqiuzhi.com/jobs/1220599.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 葫芦岛 | 2026-12-22 | — |
+| ↳ | **[视频剪辑](https://jinliqiuzhi.com/jobs/1220600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 葫芦岛 | 2026-12-22 | — |
 | **上汽集团** | **[AI视频设计](https://jinliqiuzhi.com/jobs/1216230.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | — | 2026-12-17 | — |
 | **中国旅游集团** | **[编导](https://jinliqiuzhi.com/jobs/1212273.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 深圳 | 2026-12-16 | — |
 | **河北省话剧院演艺** | **[导演](https://jinliqiuzhi.com/jobs/1188286.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 石家庄 | 2026-12-01 | — |
@@ -98,7 +99,6 @@
 | **北京南海影业** | **[新媒体视频编辑](https://jinliqiuzhi.com/jobs/1169891.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 北京 | 2026-11-25 | — |
 | **深圳广播电影电视集团** | **[摄像](https://jinliqiuzhi.com/jobs/1176420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 深圳 | 2026-11-24 | — |
 | ↳ | **[主持人](https://jinliqiuzhi.com/jobs/1176415.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 深圳 | 2026-11-24 | — |
-| **南昌良良实业** | **[编导](https://jinliqiuzhi.com/jobs/1162704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 南昌 | 2026-11-23 | — |
 
 ## 直播
 
