@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
     {
       "id": 1220599,
@@ -58,7 +58,7 @@
       ],
       "posted_at": "2026-12-22T03:29:56",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:21:24.595475"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1220600,
@@ -112,7 +112,7 @@
       ],
       "posted_at": "2026-12-22T03:29:32",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:21:14.369433"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1218689,
@@ -174,7 +174,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218688,
@@ -237,7 +237,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218686,
@@ -298,7 +298,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218683,
@@ -352,7 +352,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218682,
@@ -410,7 +410,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218681,
@@ -467,7 +467,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218680,
@@ -524,7 +524,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218679,
@@ -581,7 +581,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1218678,
@@ -642,7 +642,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-22T20:49:00.299088"
+      "last_seen_at": "2026-12-23T21:00:41.346976"
     },
     {
       "id": 1216312,
@@ -714,7 +714,7 @@
       "skills": [],
       "posted_at": "2026-12-18T02:18:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1216230,
@@ -767,7 +767,7 @@
       ],
       "posted_at": "2026-12-17T07:28:42",
       "first_seen_at": "2026-12-18T20:53:04.840955",
-      "last_seen_at": "2026-12-22T21:08:28.709759"
+      "last_seen_at": "2026-12-23T20:30:52.252859"
     },
     {
       "id": 1214626,
@@ -819,7 +819,7 @@
       ],
       "posted_at": "2026-12-16T17:49:03.305000",
       "first_seen_at": "2026-12-17T20:48:45.836032",
-      "last_seen_at": "2026-12-22T21:06:25.597141"
+      "last_seen_at": "2026-12-23T20:29:18.048397"
     },
     {
       "id": 1218987,
@@ -887,7 +887,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1212273,
@@ -940,7 +940,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1214069,
@@ -985,7 +985,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1201856,
@@ -1042,7 +1042,7 @@
       ],
       "posted_at": "2026-12-10T11:59:11",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-22T19:18:46.935839"
+      "last_seen_at": "2026-12-23T19:16:10.912037"
     },
     {
       "id": 1184247,
@@ -1091,7 +1091,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:13:40",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184250,
@@ -1140,7 +1140,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:11:54",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1184252,
@@ -1191,7 +1191,7 @@
       ],
       "posted_at": "2026-12-03T08:09:21",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1186646,
@@ -1252,7 +1252,7 @@
       ],
       "posted_at": "2026-12-03T01:49:00",
       "first_seen_at": "2026-12-03T16:57:02.031282",
-      "last_seen_at": "2026-12-22T19:02:26.041923"
+      "last_seen_at": "2026-12-23T19:02:26.429075"
     },
     {
       "id": 1188286,
@@ -1309,7 +1309,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1178603,
@@ -1370,7 +1370,7 @@
       ],
       "posted_at": "2026-11-27T02:58:23.141000",
       "first_seen_at": "2026-11-27T21:14:51.453730",
-      "last_seen_at": "2026-12-22T19:16:24.713283"
+      "last_seen_at": "2026-12-23T19:18:22.625864"
     },
     {
       "id": 1201103,
@@ -1432,7 +1432,7 @@
       ],
       "posted_at": "2026-11-27T01:27:03",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-22T20:38:41.937318"
+      "last_seen_at": "2026-12-23T20:35:15.652549"
     },
     {
       "id": 1173629,
@@ -1492,7 +1492,7 @@
       ],
       "posted_at": "2026-11-26T17:28:03",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1173892,
@@ -1551,7 +1551,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1173884,
@@ -1610,7 +1610,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1173554,
@@ -1666,7 +1666,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1171731,
@@ -2991,7 +2991,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1169890,
@@ -3049,513 +3049,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
-    },
-    {
-      "id": 1176420,
-      "title": "摄像",
-      "company": "深圳广播电影电视集团",
-      "brand": "深圳广播电影电视集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ARHyf3wanV43voJWR2Et4t1.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.sztv.com.cn/app",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "摄影/摄像师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届或2026届（离校未就业）毕业生，本科及以上学历及相应学位",
-      "major_requirement": "不限专业",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T13:20:00",
-      "first_seen_at": "2026-11-26T23:35:00.151758",
-      "last_seen_at": "2026-12-09T18:46:02.233873"
-    },
-    {
-      "id": 1176418,
-      "title": "记者",
-      "company": "深圳广播电影电视集团",
-      "brand": "深圳广播电影电视集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ARHyf3wanV43voJWR2Et4t1.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.sztv.com.cn/app",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届或2026届（离校未就业）毕业生，本科及以上学历及相应学位",
-      "major_requirement": "不限专业",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T13:20:00",
-      "first_seen_at": "2026-11-26T23:35:00.151758",
-      "last_seen_at": "2026-12-09T18:46:04.311493"
-    },
-    {
-      "id": 1176415,
-      "title": "主持人",
-      "company": "深圳广播电影电视集团",
-      "brand": "深圳广播电影电视集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ARHyf3wanV43voJWR2Et4t1.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.sztv.com.cn/app",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "主持人/DJ",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届或2026届（离校未就业）毕业生，本科及以上学历及相应学位",
-      "major_requirement": "专业要求：不限专业",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T13:20:00",
-      "first_seen_at": "2026-11-26T23:35:00.151758",
-      "last_seen_at": "2026-12-09T18:46:04.197860"
-    },
-    {
-      "id": 1168228,
-      "title": "融媒体编辑",
-      "company": "中国新闻发展有限责任公司湖南分公司",
-      "brand": "中国新闻发展有限责任公司湖南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=24c2258b-fdde-4b33-bd86-d8e75dc2451b",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "中国语言文学类",
-        "新闻传播学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）\n经济学（02）\n中国语言文学（0501）\n新闻传播学（0503）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:19:16.499536"
-    },
-    {
-      "id": 1168226,
-      "title": "编辑",
-      "company": "新华网河南分公司",
-      "brand": "新华网河南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=4ab4e1bb-3ecb-484f-b3f1-d4f936f5386a",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "网站编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "经济学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学",
-        "艺术学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学（02）\n中国语言文学（0501）\n新闻传播学（0503）\n历史学（06）\n艺术学（1301）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:19:13.053534"
-    },
-    {
-      "id": 1168222,
-      "title": "全媒编辑",
-      "company": "新华网江西分公司",
-      "brand": "新华网江西分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=62daaa28-5aa1-40c0-98b3-ec438d3c5163",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "经济学",
-        "法学",
-        "教育学",
-        "文学",
-        "历史学",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学（02）\n法学（03）\n教育学（04）\n文学（05）\n历史学（06）\n管理学（12）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:20:20.687004"
-    },
-    {
-      "id": 1168221,
-      "title": "采编人员",
-      "company": "新华网福建分公司",
-      "brand": "新华网福建分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=a8bd103f-acf1-4a59-a781-974c4d24a1f3",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）\n经济学（02）\n中国语言文学（0501）\n新闻传播学（0503）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:20:26.125119"
-    },
-    {
-      "id": 1168217,
-      "title": "采编人员",
-      "company": "新华网上海分公司",
-      "brand": "新华网上海分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=265577fb-aae7-4198-baeb-ed7058f2dcf1",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）\n经济学（02）\n中国语言文学（0501）\n新闻传播学（0503）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:20:33.257286"
-    },
-    {
-      "id": 1168210,
-      "title": "编辑",
-      "company": "新华网山西分公司",
-      "brand": "新华网山西分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=65688f37-f082-4724-a2ea-37be253ab84c",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）\n经济学（02）\n中国语言文学（0501）\n新闻传播学（0503）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分以上",
-        "雅思6分以上",
-        "托福85分以上"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T19:51:56.063462",
-      "last_seen_at": "2026-12-11T15:21:45.605073"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     }
   ]
 }
