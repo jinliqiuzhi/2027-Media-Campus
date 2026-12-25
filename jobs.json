@@ -1,7 +1,376 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1224726,
+      "title": "办公室新闻处工作人员",
+      "company": "中国轻工业联合会",
+      "brand": "中国轻工业联合会",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XDtcJOSApbqkZQHQAWdo.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232810117169416591",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "记者/采编",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "政府/事业单位"
+      ],
+      "majors": [
+        "新闻学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "新闻学、轻工技术与工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 20000,
+      "skills": [
+        "表达沟通",
+        "文字写作能力"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T20:57:24.702079"
+    },
+    {
+      "id": 1224698,
+      "title": "动物昆虫类 英文学术期刊助理编辑",
+      "company": "曼迪匹艾（北京）科技服务有限公司",
+      "brand": "曼迪匹艾科技服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrscE1MPibw3kS2AL3S2R3X.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232858487476979858",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "理学",
+        "兽医公共卫生"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "动物学，畜牧，兽医，昆虫生物学，昆虫生理学，昆虫生态学，生物学等专业背景；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 22000,
+      "skills": [
+        "英语六级",
+        "office办公软件"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:16:16.010300"
+    },
+    {
+      "id": 1224697,
+      "title": "环境科学 环境工程类 英文学术期刊助理编辑",
+      "company": "曼迪匹艾（北京）科技服务有限公司",
+      "brand": "曼迪匹艾科技服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrscE1MPibw3kS2AL3S2R3X.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232858525980690575",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "生态学",
+        "医学",
+        "公共卫生与预防医学类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "环境科学与应用，医学，遗传学，生物化学，生态学，公共卫生等专业背景；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 20000,
+      "skills": [
+        "英语六级",
+        "office办公软件"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:16:17.120475"
+    },
+    {
+      "id": 1224694,
+      "title": "分析化学 英文学术助理编辑",
+      "company": "曼迪匹艾（北京）科技服务有限公司",
+      "brand": "曼迪匹艾科技服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrscE1MPibw3kS2AL3S2R3X.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232858561867159550",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "化学",
+        "应用化学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "化学，分析化学，应用化学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 22000,
+      "skills": [
+        "英语六级",
+        "office办公软件"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:16:16.415348"
+    },
+    {
+      "id": 1224692,
+      "title": "机械类 英文学术期刊助理编辑",
+      "company": "曼迪匹艾（北京）科技服务有限公司",
+      "brand": "曼迪匹艾科技服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrscE1MPibw3kS2AL3S2R3X.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232858603927636111",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "机械工程",
+        "机械设计制造及其自动化",
+        "材料成型及控制工程",
+        "机械电子工程",
+        "过程装备与控制工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "机械工程，机械设计制造及其自动化，材料成型及控制工程，机械电子工程，过程装备与控制工程等专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 22000,
+      "skills": [
+        "英语六级",
+        "office办公软件"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:16:14.002783"
+    },
+    {
+      "id": 1224689,
+      "title": "出版专员 | 北京（通州） | 编辑",
+      "company": "曼迪匹艾（北京）科技服务有限公司",
+      "brand": "曼迪匹艾科技服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrscE1MPibw3kS2AL3S2R3X.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232858712358787070",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "出版发行",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "博士学历，自然科学相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 24000,
+      "salary_max": 32000,
+      "skills": [
+        "英语书面及口语表达能力"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:17:18.425029"
+    },
+    {
+      "id": 1224893,
+      "title": "短视频拍剪",
+      "company": "西安嘉点意思影视文化传媒有限公司",
+      "brand": "西安嘉点意思影视文化传媒",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232548836290070670",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "视频剪辑",
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有短视频成熟作品及相关工作经验优先，有直播间软硬件搭建相关工作经验优先。",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3000,
+      "salary_max": 4000,
+      "skills": [
+        "主流微单、手机",
+        "短视频素材拍摄",
+        "基础构图",
+        "电脑剪映",
+        "短视频剪辑",
+        "基础包装"
+      ],
+      "posted_at": "2026-12-22T06:45:08",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:04:23.297921"
+    },
     {
       "id": 1220599,
       "title": "编导",
@@ -58,7 +427,7 @@
       ],
       "posted_at": "2026-12-22T03:29:56",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1220600,
@@ -112,7 +481,7 @@
       ],
       "posted_at": "2026-12-22T03:29:32",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218689,
@@ -714,7 +1083,7 @@
       "skills": [],
       "posted_at": "2026-12-18T02:18:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1216230,
@@ -767,7 +1136,7 @@
       ],
       "posted_at": "2026-12-17T07:28:42",
       "first_seen_at": "2026-12-18T20:53:04.840955",
-      "last_seen_at": "2026-12-23T20:30:52.252859"
+      "last_seen_at": "2026-12-24T20:34:51.501003"
     },
     {
       "id": 1214626,
@@ -819,7 +1188,7 @@
       ],
       "posted_at": "2026-12-16T17:49:03.305000",
       "first_seen_at": "2026-12-17T20:48:45.836032",
-      "last_seen_at": "2026-12-23T20:29:18.048397"
+      "last_seen_at": "2026-12-24T21:04:23.281790"
     },
     {
       "id": 1218987,
@@ -887,7 +1256,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1212273,
@@ -940,7 +1309,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1214069,
@@ -985,7 +1354,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1201856,
@@ -1042,7 +1411,7 @@
       ],
       "posted_at": "2026-12-10T11:59:11",
       "first_seen_at": "2026-12-10T19:24:55.612084",
-      "last_seen_at": "2026-12-23T19:16:10.912037"
+      "last_seen_at": "2026-12-24T19:18:02.605613"
     },
     {
       "id": 1184247,
@@ -1091,7 +1460,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:13:40",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-23T19:41:47.486194"
+      "last_seen_at": "2026-12-24T19:45:49.453127"
     },
     {
       "id": 1184250,
@@ -1140,7 +1509,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:11:54",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-23T19:41:47.486194"
+      "last_seen_at": "2026-12-24T19:45:49.453127"
     },
     {
       "id": 1184252,
@@ -1191,7 +1560,7 @@
       ],
       "posted_at": "2026-12-03T08:09:21",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-23T19:41:47.486194"
+      "last_seen_at": "2026-12-24T19:45:49.453127"
     },
     {
       "id": 1186646,
@@ -1252,7 +1621,7 @@
       ],
       "posted_at": "2026-12-03T01:49:00",
       "first_seen_at": "2026-12-03T16:57:02.031282",
-      "last_seen_at": "2026-12-23T19:02:26.429075"
+      "last_seen_at": "2026-12-24T19:02:36.121820"
     },
     {
       "id": 1188286,
@@ -1309,7 +1678,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1178603,
@@ -1370,7 +1739,7 @@
       ],
       "posted_at": "2026-11-27T02:58:23.141000",
       "first_seen_at": "2026-11-27T21:14:51.453730",
-      "last_seen_at": "2026-12-23T19:18:22.625864"
+      "last_seen_at": "2026-12-24T19:16:22.472565"
     },
     {
       "id": 1201103,
@@ -1432,67 +1801,7 @@
       ],
       "posted_at": "2026-11-27T01:27:03",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-23T20:35:15.652549"
-    },
-    {
-      "id": 1173629,
-      "title": "新闻采编和新媒体运营",
-      "company": "雄安传媒有限公司",
-      "brand": "雄安传媒",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228758334025502436",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻学",
-        "传播学",
-        "影视摄影与制作"
-      ],
-      "graduation_requirement": "2027年国内外普通高等院校毕业生（国内毕业生需在2027年7月31日前取得毕业证书及学位证书，国（境）外毕业生需在2027年7月31日前取得教育部学历学位认证）。",
-      "major_requirement": "硕士研究生及以上学历，取得相应学位证书，新闻学、传播学、影视摄影与制作、播音主持与艺术等相关专业。",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字功底",
-        "语言表达能力",
-        "互联网思维",
-        "用户意识",
-        "新闻敏感度",
-        "内容编审规范",
-        "新媒体平台规则与内容特性",
-        "文案撰写",
-        "图文排版",
-        "短视频脚本撰写",
-        "基础拍摄剪辑",
-        "秀米",
-        "剪映",
-        "PR"
-      ],
-      "posted_at": "2026-11-26T17:28:03",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:54:45.936051"
     },
     {
       "id": 1173892,
@@ -1551,7 +1860,66 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
+    },
+    {
+      "id": 1173885,
+      "title": "演员",
+      "company": "中旅国际-深圳锦绣中华发展有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228785680300379873",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "演员/配音员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [
+        "戏剧与影视学类",
+        "表演",
+        "音乐剧"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，表演、舞蹈、戏剧、音乐剧等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "舞台表演功底",
+        "形体",
+        "表现力",
+        "沟通表达"
+      ],
+      "posted_at": "2026-11-26T16:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-24T21:20:17.682100"
     },
     {
       "id": 1173884,
@@ -1610,1446 +1978,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173554,
-      "title": "期刊编辑(电气类科技期刊)",
-      "company": "机械工业北京电工技术经济研究所",
-      "brand": "机械工业北京电工技术经济研究所",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F8QoL1BiM4z31Z6tZ1VO4GR.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228774966101806818",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "能源动力类",
-        "电气类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "电气、能源类等电力相关理工科相关专业，硕士研究生及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字功底",
-        "学术内容甄别与梳理",
-        "办公软件",
-        "文献检索",
-        "期刊编辑系统"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1171731,
-      "title": "编辑",
-      "company": "新华出版社有限责任公司",
-      "brand": "新华出版社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=604d144c-dfa3-46ca-ba89-f58c17350336",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "文学",
-        "历史学",
-        "智能科学与技术",
-        "图书情报与档案管理类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学（01）\n文学（05）\n历史学（06）\n图书情报（1255）\n智能科学与技术（1405）等社科文史类或计算机科学技术类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "编辑功底",
-        "语言文字能力",
-        "传统编校功底",
-        "数字化复合能力",
-        "人工智能技术在出版领域的应用方向",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:02:26.547842"
-    },
-    {
-      "id": 1171727,
-      "title": "金融记者",
-      "company": "《经济参考报》社有限责任公司",
-      "brand": "《经济参考报》社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=f3d57d46-2705-4203-8e0d-f4df0290f858",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学类",
-        "金融学类",
-        "法学类",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学类（0201）\n金融学类（0203）\n新闻传播学类（0503）\n中国语言文学类（0501）\n哲学（0101）\n法学类（0301）\n历史学（06）等",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字采编功底",
-        "基础金融数据分析能力",
-        "金融机构、行业专家等采访渠道开发与维护能力",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:02:14.777071"
-    },
-    {
-      "id": 1171726,
-      "title": "财经采编",
-      "company": "中国财富传媒集团有限公司",
-      "brand": "中国财富传媒集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=ffab6d7b-57dc-4238-9c6d-a4324317bfdc",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学",
-        "法学",
-        "文学",
-        "历史学",
-        "计算机类",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学（02）\n法学（03）\n文学（05）\n历史学（06）\n管理学（12）\n哲学（0101）\n计算机类（0809）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:02:48.190426"
-    },
-    {
-      "id": 1171723,
-      "title": "英文分析师",
-      "company": "中国经济信息社有限公司",
-      "brand": "中国经济信息社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=264e1aca-4677-4c74-9b7b-4cc4a54df91b",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "外国语言文学类",
-        "新闻传播学类",
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学类（0502）新闻传播学类（0503）戏剧与影视（1354）等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文听说读写译能力",
-        "视频内容制作及融媒体内容转化能力",
-        "剪映",
-        "达芬奇（DaVinci Resolve）",
-        "Adobe Premiere",
-        "Photoshop",
-        "英语专业八级",
-        "雅思7.5分及以上",
-        "大学英语六级650分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:25.948117"
-    },
-    {
-      "id": 1171720,
-      "title": "驻外记者\n（德语）",
-      "company": "新华网股份有限公司",
-      "brand": "新华网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "internet",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=846cf7c5-67b2-47af-b245-b7d5b35f3a6b",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "德语",
-        "翻译",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学(0502)\n翻译(0551)\n中国语言文学（0501）\n哲学（0101）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "德语",
-        "听说读写译能力",
-        "本语种国家的政治、经济、社会、文化等基本情况",
-        "德语专业四级",
-        "大学英语六级",
-        "托福",
-        "雅思"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:01.282264"
-    },
-    {
-      "id": 1171718,
-      "title": "驻外记者\n（朝鲜语）",
-      "company": "新华网股份有限公司",
-      "brand": "新华网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "internet",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=d0e72a85-a355-4594-a0c5-3fec503ca81e",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "文学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "朝鲜语",
-        "翻译",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "文学类（05）\n外国语言文学（0502）\n翻译（0551）\n中国语言文学（0501）\n哲学（0101）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国际舆论传播态势",
-        "信息感知能力",
-        "文字撰写能力",
-        "韩语TOPIK六级",
-        "口语水平",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:14.854645"
-    },
-    {
-      "id": 1171716,
-      "title": "新媒体采编",
-      "company": "新华网股份有限公司",
-      "brand": "新华网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "internet",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=98a73768-574f-4ede-ab9e-7dd091d72d65",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学类",
-        "经济学类",
-        "法学类",
-        "文学",
-        "历史学类",
-        "艺术学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "哲学类（01）\n经济学类（02）\n法学类（03）\n文学类（05）\n历史学类（06）\n艺术学类（13）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "创意策划能力",
-        "AI智能体",
-        "视频剪辑",
-        "文案撰写",
-        "封面设计",
-        "各类新媒体运营工具的使用",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:35.529811"
-    },
-    {
-      "id": 1171714,
-      "title": "新媒体编辑",
-      "company": "中国广告联合有限责任公司",
-      "brand": "中国广告联合",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=7083b47d-b757-4c09-8572-ef802fbb8095",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "新闻传播学类",
-        "传播学",
-        "网络与新媒体",
-        "戏剧与影视学类",
-        "广播电视编导"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "中国语言文学（0501）\n外国语言文学（0502）\n新闻传播学（0503）\n哲学（0101）\n传播学（050304）网络与新媒体（050306T）、戏剧与影视学类（1303）中广播电视编导、播音主持艺术",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "中、英文互译",
-        "普通话标准",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:21.754341"
-    },
-    {
-      "id": 1171712,
-      "title": "文字记者",
-      "company": "中国证券报有限责任公司",
-      "brand": "中国证券报",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=801620cd-f779-4747-b4a2-28c4ca0b6ae4",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "经济学类",
-        "新闻传播学类",
-        "工学",
-        "材料科学与工程",
-        "电子科学与技术",
-        "计算机科学与技术",
-        "生物医学工程",
-        "生物工程",
-        "戏剧与影视学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学类（02）\n新闻传播学（0503）\n新闻与传播（0552）\n戏剧与影视（1354）\n工学类\n（0805材料科学与工程0856材料与化工0809电子科学与技术0812计算机科学与技术0831生物医学工程0836生物工程0860生物与医药）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字表达能力",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:23.956434"
-    },
-    {
-      "id": 1171711,
-      "title": "视频记者",
-      "company": "中国证券报有限责任公司",
-      "brand": "中国证券报",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=b9bd5608-95aa-4934-8276-8034fe02d65b",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学类",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学",
-        "艺术学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学类（02）\n新闻传播学（0503）\n新闻与传播（0552）\n哲学（0101）\n中国语言文学（0501）\n历史学（06）\n艺术学类（13）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "视频编辑软件",
-        "剪辑视频",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:14.689446"
-    },
-    {
-      "id": 1171710,
-      "title": "融合传播运营",
-      "company": "中国图片社有限责任公司",
-      "brand": "中国图片社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=bab3a616-3c71-4b25-88fc-4bbbc53d86e2",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "文学",
-        "艺术学",
-        "设计学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "文学（05）\n艺术学（13）\n设计（1357）\n新闻与传播学（0503）\n新闻与传播（0552）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "图片、影像等视觉类产品的技术应用",
-        "文字和视觉表达能力",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:27.532727"
-    },
-    {
-      "id": 1171707,
-      "title": "编辑校对",
-      "company": "新华社印务有限责任公司",
-      "brand": "新华社印务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=cb8e1352-4f95-4962-aece-1385e63545f7",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "专业要求\n新闻传播学（0503）\n中国语言文学（0501）\n哲学（0101）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字表达能力",
-        "Word",
-        "Excel",
-        "Photoshop",
-        "PPT",
-        "大学英语四级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:22.854265"
-    },
-    {
-      "id": 1171705,
-      "title": "新媒体编辑\n（英语）",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=2e1636bc-6863-4082-878d-2adeeced58a1",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "网站编辑",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "英语",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学类（0502）\n新闻传播学类（国际传播方向）（0503）\n哲学（0101）\n中国语言文学（0501）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文客户端的编辑和运维",
-        "英文社交媒体传播特点",
-        "英文融媒体产品的采制和编辑",
-        "英语听说读写能力",
-        "口语流利",
-        "大学英语六级520分及以上",
-        "英语专业四级及以上",
-        "雅思6.5分及以上",
-        "托福95分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:19.055617"
-    },
-    {
-      "id": 1171704,
-      "title": "新媒体编辑\n（芬兰语）",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=061516a4-2d7c-4478-a4a2-73d1e715b145",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "芬兰语",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "芬兰语（050245）\n外国语言文学类（0502）\n新闻传播学类（0503）\n哲学（0101）\n中国语言文学（0501）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文社交媒体传播特点",
-        "国际传播态势",
-        "芬兰语听说读写能力",
-        "大学英语六级520分及以上",
-        "英语专业四级及以上",
-        "雅思6.5分及以上",
-        "托福95分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:27.005798"
-    },
-    {
-      "id": 1171703,
-      "title": "驻外记者\n（英语）",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=2574db1d-f049-4190-95dc-9a629a19ea37",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "新闻传播学类",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学类（0502）\n新闻传播学类（国际传播方向）（0503）\n哲学（0101）\n中国语言文学（0501）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语听说读写译能力",
-        "新闻素养",
-        "国际舆论传播态势",
-        "新媒体采编能力",
-        "大学英语六级520分及以上",
-        "英语专业四级及以上等级证书",
-        "雅思6.5分及以上",
-        "托福95分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:35.310537"
-    },
-    {
-      "id": 1171702,
-      "title": "新媒体编辑",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=a37f0d62-c186-49d7-922c-26727eac1d75",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "文案编辑",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻传播学类",
-        "广播电视学",
-        "网络与新媒体",
-        "戏剧与影视学类",
-        "电影学",
-        "广播电视编导",
-        "影视摄影与制作",
-        "影视技术",
-        "设计学类",
-        "数字媒体艺术",
-        "新媒体艺术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "戏剧与影视学类（1303）：电影学、广播电视编导、影视摄影与制作、影视技术等专业；新闻传播学类（0503）：广播电视学、网络与新媒体等专业；设计学类（1305）：数字媒体艺术、新媒体艺术",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "报道策划能力",
-        "新媒体文案写作能力",
-        "新媒体传播思维",
-        "抖音、快手、B站、小红书等视频类社交媒体产品调性和传播规律",
-        "剪映，PR等视频剪辑软件",
-        "新闻类视频剪辑",
-        "动画制作",
-        "动效制作",
-        "特效添加",
-        "调色",
-        "音效处理",
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:31.452028"
-    },
-    {
-      "id": 1171701,
-      "title": "驻外记者\n（日语）",
-      "company": "参考消息报社",
-      "brand": "参考消息报社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=5aa77c12-4371-4648-8be9-10754b7e3c38",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "日语",
-        "翻译",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学(0502) \n翻译(0551) \n中国语言文学（0501）\n哲学（0101）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "日语",
-        "听说读写译能力",
-        "本语种国家的政治、经济、社会、文化等基本情况",
-        "国际舆论传播态势",
-        "文字撰写能力",
-        "日语N1",
-        "日语专业八级",
-        "大学英语六级425分及以上",
-        "托福85分及以上",
-        "雅思6分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:16.306009"
-    },
-    {
-      "id": 1171700,
-      "title": "新闻采编",
-      "company": "参考消息报社",
-      "brand": "参考消息报社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=f8505118-9a4e-4c71-8e75-bfeba210d37c",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "政治学类",
-        "国际政治",
-        "外交学",
-        "国际事务与国际关系",
-        "国际组织与全球治理",
-        "新闻传播学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "新闻传播学类（0503）；政治学（0302）：国际政治、外交学、国际事务与国际关系、国际组织与全球治理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国际政治",
-        "国际新闻",
-        "国际传播",
-        "外交学",
-        "境内外知名媒体",
-        "外语能力",
-        "中文阅读写作能力",
-        "大学英语六级425分及以上",
-        "托福85分及以上",
-        "雅思6分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:05:09.353917"
-    },
-    {
-      "id": 1171699,
-      "title": "驻外记者\n（瑞典语）",
-      "company": "参考消息报社",
-      "brand": "参考消息报社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=f2cc047f-690b-413e-84b9-1fc12f3867bd",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "中国语言文学类",
-        "外国语言文学类",
-        "瑞典语",
-        "翻译",
-        "历史学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "外国语言文学(0502) \n翻译(0551)\n中国语言文学（0501）\n哲学（0101）\n历史学（06）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "瑞典语",
-        "听说读写译能力",
-        "本语种国家的政治、经济、社会、文化等基本情况",
-        "国际舆论传播态势",
-        "文字撰写能力",
-        "大学英语六级425分及以上",
-        "托福85分及以上",
-        "雅思6分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:25.538573"
-    },
-    {
-      "id": 1171698,
-      "title": "新闻史研究员",
-      "company": "新华社",
-      "brand": "新华社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=b9e24510-324e-4815-b7df-9e333150e002",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "其他传媒职位",
-      "category_l3": "其他传媒职位",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻传播学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "新闻传播学（0503）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "中国共产党新闻舆论宣传史及中国新闻史、新闻传播理论等领域的研究基础",
-        "较高的理论研究水平",
-        "大学英语六级425分及以上",
-        "托福85分及以上",
-        "雅思6分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:55.589815"
-    },
-    {
-      "id": 1171697,
-      "title": "国际融媒采编",
-      "company": "新华社研究院",
-      "brand": "新华社研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=f343e4fc-0e71-4f7b-b330-63facfd7fec8",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "导演/编导",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻传播学类",
-        "计算机科学与技术",
-        "戏剧与影视学类",
-        "设计学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "新闻传播学（0503）\n计算机科学与技术（0812）\n戏剧与影视学类（1303）\n设计学类（1305）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "视频产品选题策划",
-        "中英文脚本撰写",
-        "视频拍摄",
-        "视频剪辑及制作",
-        "各类视频剪辑软件和AI软件",
-        "视频剪辑",
-        "动画制作",
-        "动效制作",
-        "特效添加",
-        "调色",
-        "音效处理",
-        "英语听说读写译能力",
-        "大学英语六级520分及以上",
-        "雅思6.5分及以上",
-        "托福90分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:04:40.160675"
-    },
-    {
-      "id": 1171695,
-      "title": "中文采编",
-      "company": "半月谈杂志社",
-      "brand": "半月谈杂志社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=c0f1c3f5-b96e-4a7d-b798-e848716aa531",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "记者/采编",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "哲学",
-        "经济学类",
-        "法学",
-        "中国语言文学类",
-        "新闻传播学类",
-        "历史学",
-        "电子信息类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "新闻传播学（0503）\n新闻与传播（0552）\n经济学类（02010202）\n法学（0301）\n中国语言文学（0501）\n哲学（0101）\n历史学（06）\n电子信息类（0807）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字表达能力",
-        "大学英语六级425分及以上",
-        "托福85分及以上",
-        "雅思6分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:06:27.337050"
-    },
-    {
-      "id": 1169891,
-      "title": "新媒体视频编辑",
-      "company": "北京南海影业有限公司",
-      "brand": "北京南海影业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kdHo63B6DAR23Tjnw42tuVv.svg",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228634654452747992",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "视频剪辑",
-      "education_min": "bachelor",
-      "years_min": 1,
-      "years_max": 5,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "新闻传播学类"
-      ],
-      "graduation_requirement": "本科及以上学历，传媒、新闻、影视等相关专业优先，2027届应届生需要面试后尽快上岗；",
-      "major_requirement": "传媒、新闻、影视等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "1_3",
-      "experience_requirement": "1-5年",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9000,
-      "salary_max": 14000,
-      "skills": [
-        "抖音、快手、视频号、B站等社交平台",
-        "视频制作能力",
-        "视频剪辑软件（如 Premiere、Final Cut Pro、剪映等）",
-        "图片处理软件（如 Photoshop 等）",
-        "文字功底",
-        "创意能力"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1169890,
-      "title": "英文视频编辑",
-      "company": "北京南海影业有限公司",
-      "brand": "北京南海影业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kdHo63B6DAR23Tjnw42tuVv.svg",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228634888343916257",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "采编/写作/出版",
-      "category_l3": "编辑",
-      "education_min": "bachelor",
-      "years_min": 1,
-      "years_max": 5,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "英语",
-        "国际新闻与传播"
-      ],
-      "graduation_requirement": "英语、国际新闻等专业优先考虑，2027届应届生需要尽快上岗",
-      "major_requirement": "英语、国际新闻等专业优先考虑",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "1_3",
-      "experience_requirement": "1-5年",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9000,
-      "salary_max": 14000,
-      "skills": [
-        "英语听、说、读、写能力",
-        "新闻敏感度",
-        "国际新闻传播",
-        "海外社交媒体传播特性、发展模式",
-        "视频剪辑、制作"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     }
   ]
 }

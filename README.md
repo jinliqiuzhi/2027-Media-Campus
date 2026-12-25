@@ -1,8 +1,8 @@
 # 2027 传媒影视直播校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的传媒影视直播方向的校招岗位（含影视媒体、采编写作与直播岗位），兼顾 2026 届春招补录与 2027 届校招，共 **53** 个，每天自动更新。
+最近 30 天企业官网新发布的传媒影视直播方向的校招岗位（含影视媒体、采编写作与直播岗位），兼顾 2026 届春招补录与 2027 届校招，共 **35** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>53</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E7%9B%B4%E6%92%AD%2F%E5%BD%B1%E8%A7%86%2F%E4%BC%A0%E5%AA%92&from=github&intent=%E4%BC%A0%E5%AA%92%E5%BD%B1%E8%A7%86%E7%9B%B4%E6%92%AD%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_media_campus">锦鲤求职 · 传媒影视直播校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>35</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E7%9B%B4%E6%92%AD%2F%E5%BD%B1%E8%A7%86%2F%E4%BC%A0%E5%AA%92&from=github&intent=%E4%BC%A0%E5%AA%92%E5%BD%B1%E8%A7%86%E7%9B%B4%E6%92%AD%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_media_campus">锦鲤求职 · 传媒影视直播校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E7%9B%B4%E6%92%AD%2F%E5%BD%B1%E8%A7%86%2F%E4%BC%A0%E5%AA%92&from=github&intent=%E4%BC%A0%E5%AA%92%E5%BD%B1%E8%A7%86%E7%9B%B4%E6%92%AD%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_media_campus">
@@ -30,15 +30,21 @@
 
 ## 目录
 
-- [采编/写作/出版](#采编写作出版)（35）
+- [采编/写作/出版](#采编写作出版)（18）
 - [影视媒体](#影视媒体)（11）
 - [直播](#直播)（5）
-- [其他](#其他)（2）
+- [其他](#其他)（1）
 
 ## 采编/写作/出版
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国轻工业联合会** | **[办公室新闻处工作人员](https://jinliqiuzhi.com/jobs/1224726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
+| **曼迪匹艾科技服务** | **[动物昆虫类 英文学术期刊助理编辑](https://jinliqiuzhi.com/jobs/1224698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[环境科学 环境工程类 英文学术期刊助理编辑](https://jinliqiuzhi.com/jobs/1224697.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[分析化学 英文学术助理编辑](https://jinliqiuzhi.com/jobs/1224694.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[机械类 英文学术期刊助理编辑](https://jinliqiuzhi.com/jobs/1224692.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
+| ↳ | **[出版专员 ｜ 北京（通州） ｜ 编辑](https://jinliqiuzhi.com/jobs/1224689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-24 | — |
 | **东莞市羊城晚报媒体发展** | **[全媒体专员](https://jinliqiuzhi.com/jobs/1218689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 东莞 | 2026-12-21 | — |
 | **羊城晚报报业集团** | **[评论员](https://jinliqiuzhi.com/jobs/1218688.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 广州 | 2026-12-21 | — |
 | **集团** | **[全媒体采编（报纸编辑方向）](https://jinliqiuzhi.com/jobs/1218686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 广州 | 2026-12-21 | — |
@@ -51,34 +57,12 @@
 | **中央广播电视总台** | **[编辑记者（地方总站）4人](https://jinliqiuzhi.com/jobs/1216312.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 南京、合肥、贵阳 | 2026-12-18 | — |
 | **中国旅游集团** | **[项目BP](https://jinliqiuzhi.com/jobs/1218987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 深圳 | 2026-12-16 | — |
 | **中国有研** | **[出版专员-出版拓展部_有科出版2027校园招聘](https://jinliqiuzhi.com/jobs/1186646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-12-03 | — |
-| **雄安传媒** | **[新闻采编和新媒体运营](https://jinliqiuzhi.com/jobs/1173629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-27 | — |
-| **机械工业北京电工技术经济研究所** | **[期刊编辑(电气类科技期刊)](https://jinliqiuzhi.com/jobs/1173554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-11-26 | — |
-| **新华出版社** | **[编辑](https://jinliqiuzhi.com/jobs/1171731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **《经济参考报》社** | **[金融记者](https://jinliqiuzhi.com/jobs/1171727.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **中国财富传媒集团** | **[财经采编](https://jinliqiuzhi.com/jobs/1171726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **中国经济信息社** | **[英文分析师](https://jinliqiuzhi.com/jobs/1171723.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **新华网** | **[驻外记者 （德语）](https://jinliqiuzhi.com/jobs/1171720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[驻外记者 （朝鲜语）](https://jinliqiuzhi.com/jobs/1171718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[新媒体采编](https://jinliqiuzhi.com/jobs/1171716.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **中国广告联合** | **[新媒体编辑](https://jinliqiuzhi.com/jobs/1171714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **中国证券报** | **[文字记者](https://jinliqiuzhi.com/jobs/1171712.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[视频记者](https://jinliqiuzhi.com/jobs/1171711.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **中国图片社** | **[融合传播运营](https://jinliqiuzhi.com/jobs/1171710.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **新华社印务** | **[编辑校对](https://jinliqiuzhi.com/jobs/1171707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **新华社** | **[新媒体编辑 （英语）](https://jinliqiuzhi.com/jobs/1171705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[新媒体编辑 （芬兰语）](https://jinliqiuzhi.com/jobs/1171704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[驻外记者 （英语）](https://jinliqiuzhi.com/jobs/1171703.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[新媒体编辑](https://jinliqiuzhi.com/jobs/1171702.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **参考消息报社** | **[驻外记者 （日语）](https://jinliqiuzhi.com/jobs/1171701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[新闻采编](https://jinliqiuzhi.com/jobs/1171700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| ↳ | **[驻外记者 （瑞典语）](https://jinliqiuzhi.com/jobs/1171699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **半月谈杂志社** | **[中文采编](https://jinliqiuzhi.com/jobs/1171695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | — | 2026-11-25 | — |
-| **北京南海影业** | **[英文视频编辑](https://jinliqiuzhi.com/jobs/1169890.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88)** | 北京 | 2026-11-25 | — |
 
 ## 影视媒体
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **西安嘉点意思影视文化传媒** | **[短视频拍剪](https://jinliqiuzhi.com/jobs/1224893.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 西安 | 2026-12-22 | — |
 | **辽宁乐股软件** | **[编导](https://jinliqiuzhi.com/jobs/1220599.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 葫芦岛 | 2026-12-22 | — |
 | ↳ | **[视频剪辑](https://jinliqiuzhi.com/jobs/1220600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 葫芦岛 | 2026-12-22 | — |
 | **上汽集团** | **[AI视频设计](https://jinliqiuzhi.com/jobs/1216230.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | — | 2026-12-17 | — |
@@ -87,9 +71,8 @@
 | **乐刻运动** | **[短视频拍摄剪辑26/27](https://jinliqiuzhi.com/jobs/1178603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 杭州 | 2026-11-27 | — |
 | **思特奇** | **[新媒体类00161066](https://jinliqiuzhi.com/jobs/1201103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 北京 | 2026-11-27 | — |
 | **中国旅游集团** | **[声乐器乐演艺岗](https://jinliqiuzhi.com/jobs/1173892.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 崇左 | 2026-11-27 | — |
+| ↳ | **[演员](https://jinliqiuzhi.com/jobs/1173885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 深圳 | 2026-11-27 | — |
 | ↳ | **[演艺策划岗](https://jinliqiuzhi.com/jobs/1173884.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 深圳 | 2026-11-27 | — |
-| **新华社研究院** | **[国际融媒采编](https://jinliqiuzhi.com/jobs/1171697.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | — | 2026-11-25 | — |
-| **北京南海影业** | **[新媒体视频编辑](https://jinliqiuzhi.com/jobs/1169891.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93)** | 北京 | 2026-11-25 | — |
 
 ## 直播
 
@@ -106,7 +89,6 @@
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **河北跑得特快电子商务** | **[赛事直播技术保障](https://jinliqiuzhi.com/jobs/1214069.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%85%B6%E4%BB%96%E4%BC%A0%E5%AA%92%E8%81%8C%E4%BD%8D)** | 邢台 | 2026-12-14 | — |
-| **新华社** | **[新闻史研究员](https://jinliqiuzhi.com/jobs/1171698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_campus&utm_content=%E5%85%B6%E4%BB%96%E4%BC%A0%E5%AA%92%E8%81%8C%E4%BD%8D)** | — | 2026-11-25 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
